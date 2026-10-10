@@ -148,7 +148,7 @@ package ${package}.init;
             <#compress>
             Block below = event.getLevel().getBlockState(event.getPos().below()).getBlock();
             <#list noteBlockInstrument as block>
-            if (below == ${JavaModName}Blocks.${block.getModElement().getRegistryNameUpper()}.get()) {
+            if (below == ${block.getModElement().getRegistryNameUpper()}.get()) {
                 event.setInstrument(${block.noteBlockInstrument});
             }<#sep>else
             </#list>
