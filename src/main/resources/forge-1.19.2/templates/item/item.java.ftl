@@ -46,7 +46,7 @@ public class ${name}Item extends <#if data.hasBannerPatterns()>BannerPattern<#el
                 <#elseif data.isMusicDisc>
                 ${data.musicDiscAnalogOutput}, () -> ForgeRegistries.SOUND_EVENTS.getValue(new ResourceLocation("${data.musicDiscMusic}")),
                 </#if>new Item.Properties()
-				.tab(<@CreativeTabs data.creativeTabs/>)
+				<@addTab data.creativeTabs/>
 				<#if data.hasInventory()>
 				.stacksTo(1)
 				<#elseif data.damageCount != 0>
